@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "SAPES",
+    "slug": "sapes",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+
+    "icon": "./assets/icon.png",
+
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
+
+    "android": {
+      "icon": "./assets/icon.png",
+      "package": "com.yourcompany.sapes",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      }
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yourcompany.sapes"
+    },
+    "web": { "favicon": "./assets/icon.png" },
+    "plugins": ["expo-splash-screen"],
+    "updates": { "fallbackToCacheTimeout": 0 }
+  }
+}
